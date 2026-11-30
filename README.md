@@ -10,6 +10,7 @@ V2free auto check-in with email notification and auto-committed run.log
 基于 GitHub Actions 的 V2free 自动签到方案：定时签到、邮件通知，签到结果自动写入 `run.log` 并归档到仓库。
 
 ---
+##青龙定时准确
 
 ## 功能特性
 
